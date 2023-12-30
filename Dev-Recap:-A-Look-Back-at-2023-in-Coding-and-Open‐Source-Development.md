@@ -36,13 +36,13 @@ This year, mental health moved to the forefront of the developer's lifestyle. Th
 The integration of AI in software development in 2023 marked a pivotal shift, reshaping coding practices. This section highlights key AI trends and their impact.
 
 ### Proliferation of AI Assistants in Coding
-AI tools like ChatGPT and GitHub Copilot have transitioned from being optional to essential in the developer's toolkit. A survey revealed that 77% of developers use ChatGPT, while 46% have adopted GitHub Copilot, showcasing these tools' growing indispensability for coding efficiency and problem-solving.
+AI tools like ChatGPT and GitHub Copilot have transitioned from being optional to essential in the developer's toolkit. A survey done by JetBrains revealed that 77% of developers use ChatGPT, while 46% have adopted GitHub Copilot, showcasing these tools' growing indispensability for coding efficiency and problem-solving.
 
 ### Developers' Outlook on AI Integration
-Developers are optimistic about AI's future in software development. The enthusiasm is balanced with caution, as 59% express security concerns about using generative AI services. Despite these concerns, the push for transparent and open AI models is strong, indicating a trend towards ethical and secure AI practices in 2024.
+Developers are optimistic about AI's future in software development. The enthusiasm is balanced with caution, as many express security concerns about using generative AI services. Despite these concerns, the push for transparent and open AI models is strong, indicating a trend towards ethical and secure AI practices in 2024.
 
 ### The Future of AI in Development
-AI's trajectory in software development suggests significant changes ahead. While 60% believe AI tools will radically alter the job market, only 13% think AI will fully replace human coding. This implies an evolving role for developers, focusing more on collaboration with AI for enhanced productivity and innovation.
+AI's trajectory in software development suggests significant changes ahead. While many believe AI tools will radically alter the job market, it isn't likely that developers are going anywhere any time soon. This implies an evolving role for developers, focusing more on collaboration with AI for enhanced productivity and innovation.
 
 - [OpenAI DevDay: Keynote Recap](https://youtu.be/h02ti0Bl6zk)
 - [GitHub Universe 2023 opening keynote- Copilot in the Age of AI](https://youtu.be/NrQkdDVupQE)
