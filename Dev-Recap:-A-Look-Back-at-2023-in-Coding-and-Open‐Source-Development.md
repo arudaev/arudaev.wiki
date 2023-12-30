@@ -44,8 +44,8 @@ Developers are optimistic about AI's future in software development. The enthusi
 ### The Future of AI in Development
 AI's trajectory in software development suggests significant changes ahead. While 60% believe AI tools will radically alter the job market, only 13% think AI will fully replace human coding. This implies an evolving role for developers, focusing more on collaboration with AI for enhanced productivity and innovation.
 
-[OpenAI DevDay: Keynote Recap](https://youtu.be/h02ti0Bl6zk)
-[GitHub Universe 2023 opening keynote- Copilot in the Age of AI](https://youtu.be/NrQkdDVupQE)
+- [OpenAI DevDay: Keynote Recap](https://youtu.be/h02ti0Bl6zk)
+- [GitHub Universe 2023 opening keynote- Copilot in the Age of AI](https://youtu.be/NrQkdDVupQE)
 
 ---
 
