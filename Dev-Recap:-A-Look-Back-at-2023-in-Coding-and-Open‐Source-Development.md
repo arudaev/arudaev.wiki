@@ -14,8 +14,7 @@ On the flip side, Rust has emerged as a star, gaining popularity for its safety 
 2023 also marked the end of an era for Objective-C. Once a mainstay in iOS development, it has now made way for more modern and versatile languages like Kotlin and Dart. This transition is more than just a change in preference; it's a shift towards a future where flexibility and cross-platform compatibility are paramount.
 
 
-![Image description](https://dev-to-uploads.s3.amazonaws.com/uploads/articles/45xy8i6q970am1o4nv6s.png)
-
+![A line graph showing the trends in programming language popularity](https://github.com/HlexNC/HlexNC/assets/66517969/7957ac32-2f66-4368-9df2-4b97f486a6b4)
 
 
 ---
@@ -28,19 +27,25 @@ The tech industry's persistent gender gap has been a point of concern, but 2023 
 ### Mental Health Awareness
 This year, mental health moved to the forefront of the developer's lifestyle. The conversation around burnout, work-life balance, and mental well-being became more open and normalized. This shift towards acknowledging and addressing mental health issues is a positive step towards creating a more sustainable and humane tech culture.
 
-*Footer: [Link to a resource on mental health in tech]*
+[Link to a resource on mental health in tech](https://www.jetbrains.com/lp/devecosystem-2023/lifestyle/)
 
 ---
 
 ## AI: The New Frontier in Development
 
-### AI Integration in Development
-2023 was a landmark year for AI in software development. Tools like ChatGPT and GitHub Copilot became more than just utilities; they became integral parts of the developer's toolkit. The enthusiasm for these tools was tempered with a healthy dose of caution, as the community grappled with the security and ethical implications of AI.
+The integration of AI in software development in 2023 marked a pivotal shift, reshaping coding practices. This section highlights key AI trends and their impact.
 
-### Popular AI Tools
-ChatGPT and GitHub Copilot stood out as the frontrunners in AI-assisted development. Their ability to streamline workflows, automate mundane tasks, and even assist in complex coding challenges has made them invaluable to developers. Their widespread adoption is a clear sign of the growing role of AI in shaping the future of coding.
+### Proliferation of AI Assistants in Coding
+AI tools like ChatGPT and GitHub Copilot have transitioned from being optional to essential in the developer's toolkit. A survey revealed that 77% of developers use ChatGPT, while 46% have adopted GitHub Copilot, showcasing these tools' growing indispensability for coding efficiency and problem-solving.
 
-*Footer: [Embed a video demo of AI tools in action]*
+### Developers' Outlook on AI Integration
+Developers are optimistic about AI's future in software development. The enthusiasm is balanced with caution, as 59% express security concerns about using generative AI services. Despite these concerns, the push for transparent and open AI models is strong, indicating a trend towards ethical and secure AI practices in 2024.
+
+### The Future of AI in Development
+AI's trajectory in software development suggests significant changes ahead. While 60% believe AI tools will radically alter the job market, only 13% think AI will fully replace human coding. This implies an evolving role for developers, focusing more on collaboration with AI for enhanced productivity and innovation.
+
+[OpenAI DevDay: Keynote Recap](https://youtu.be/h02ti0Bl6zk)
+[GitHub Universe 2023 opening keynote- Copilot in the Age of AI](https://youtu.be/NrQkdDVupQE)
 
 ---
 
