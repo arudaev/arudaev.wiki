@@ -95,8 +95,9 @@ As we stand on the brink of 2024, it's exciting to ponder what the future holds.
 
 And, as we say goodbye to 2023, I wish everyone in our vibrant coding community a very Happy Coding in 2024! May this new year bring you exciting challenges, innovative solutions, and endless learning opportunities. 
 
-Cheers to collaboration, and creativity, and of course,
+Cheers to collaboration, creativity, and of course,
 
 ## Happy Coding and a Happy New Year! 🚀💻
 
 ![A horizontal pixel art banner celebrating coding and the New Year, without any text captions. The scene should depict a festive and celebratory atmosphere, incorporating elements like fireworks in the sky, a computer with code on the screen, a champagne glass, and symbols of collaboration such as multiple cursors on the screen. The banner should have a night sky filled with stars, indicating the celebration of the New Year. The overall feel should be vibrant and colorful, reminiscent of classic 8-bit video games, and should convey a sense of joy and anticipation for the year ahead.](https://github.com/HlexNC/HlexNC/assets/66517969/36a563ad-0fff-4276-91c9-2b9b4487e8ce)
+
